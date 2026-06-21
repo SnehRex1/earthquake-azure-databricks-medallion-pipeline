@@ -27,6 +27,7 @@ The project also includes:
 # 🏗️ Architecture
 
 > Add your architecture image here.
+![Uploading image.png…]()
 
 ```markdown
 ![Architecture](architecture/architecture.png)
