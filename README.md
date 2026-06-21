@@ -29,6 +29,7 @@ The project also includes:
 > Add your architecture image here.
 <img width="1801" height="897" alt="image" src="https://github.com/user-attachments/assets/1ae5ad2f-5aa2-462c-98f5-853b5a3f15b6" />
 
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/41356a62-185e-44b5-8106-d2d81181fea4" />
 
 ```markdown
 ![Architecture](architecture/architecture.png)
