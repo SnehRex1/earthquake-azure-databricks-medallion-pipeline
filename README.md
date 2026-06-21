@@ -27,7 +27,8 @@ The project also includes:
 # 🏗️ Architecture
 
 > Add your architecture image here.
-![Uploading image.png…]()
+<img width="1801" height="897" alt="image" src="https://github.com/user-attachments/assets/1ae5ad2f-5aa2-462c-98f5-853b5a3f15b6" />
+
 
 ```markdown
 ![Architecture](architecture/architecture.png)
